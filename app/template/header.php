@@ -54,3 +54,9 @@
     </div>
   </nav>
 </header>
+<script>
+let burger = document.querySelector(".menu-brger");
+burger.addEventListener("click", () => {
+   document.querySelector(".MMM").classList.toggle("hidden");
+});
+</script>
